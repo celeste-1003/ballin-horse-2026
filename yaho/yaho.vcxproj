@@ -11,23 +11,48 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="..\ball.c" />
-    <ClCompile Include="..\collision.c" />
-    <ClCompile Include="..\game.c" />
-    <ClCompile Include="..\gameover.c" />
-    <ClCompile Include="..\level.c" />
-    <ClCompile Include="..\main.c" />
-    <ClCompile Include="..\mainmenu.c" />
-    <ClCompile Include="..\utils.c" />
+    <ClInclude Include="..\header\aim.h" />
+    <ClInclude Include="..\header\assets.h" />
+    <ClInclude Include="..\header\ball.h" />
+    <ClInclude Include="..\header\collision.h" />
+    <ClInclude Include="..\header\constants.h" />
+    <ClInclude Include="..\header\credits.h" />
+    <ClInclude Include="..\header\debug.h" />
+    <ClInclude Include="..\header\draw.h" />
+    <ClInclude Include="..\header\enemy.h" />
+    <ClInclude Include="..\header\game.h" />
+    <ClInclude Include="..\header\gamedata.h" />
+    <ClInclude Include="..\header\gameover.h" />
+    <ClInclude Include="..\header\level.h" />
+    <ClInclude Include="..\header\lvlselect.h" />
+    <ClInclude Include="..\header\mainmenu.h" />
+    <ClInclude Include="..\header\pause.h" />
+    <ClInclude Include="..\header\ui.h" />
+    <ClInclude Include="..\header\utils.h" />
+    <ClInclude Include="..\header\vecmath.h" />
+    <ClInclude Include="..\splash.h" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="..\ball.h" />
-    <ClInclude Include="..\collision.h" />
-    <ClInclude Include="..\game.h" />
-    <ClInclude Include="..\gameover.h" />
-    <ClInclude Include="..\level.h" />
-    <ClInclude Include="..\mainmenu.h" />
-    <ClInclude Include="..\utils.h" />
+    <ClCompile Include="..\source\aim.c" />
+    <ClCompile Include="..\source\assets.c" />
+    <ClCompile Include="..\source\ball.c" />
+    <ClCompile Include="..\source\collision.c" />
+    <ClCompile Include="..\source\credits.c" />
+    <ClCompile Include="..\source\debug.c" />
+    <ClCompile Include="..\source\draw.c" />
+    <ClCompile Include="..\source\enemy.c" />
+    <ClCompile Include="..\source\game.c" />
+    <ClCompile Include="..\source\gamedata.c" />
+    <ClCompile Include="..\source\gameover.c" />
+    <ClCompile Include="..\source\level.c" />
+    <ClCompile Include="..\source\lvlselect.c" />
+    <ClCompile Include="..\source\main.c" />
+    <ClCompile Include="..\source\mainmenu.c" />
+    <ClCompile Include="..\source\pause.c" />
+    <ClCompile Include="..\source\splash.c" />
+    <ClCompile Include="..\source\ui.c" />
+    <ClCompile Include="..\source\utils.c" />
+    <ClCompile Include="..\source\vecmath.c" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
@@ -77,11 +102,12 @@
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <ClCompile>
-      <WarningLevel>Level3</WarningLevel>
+      <WarningLevel>Level4</WarningLevel>
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir)..</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
@@ -100,13 +126,14 @@ xcopy "$(SolutionDir)Extern\CProcessing\lib\x64\fmodL.dll" "$(OutDir)" /s /r /y 
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <ClCompile>
-      <WarningLevel>Level3</WarningLevel>
+      <WarningLevel>Level4</WarningLevel>
       <FunctionLevelLinking>true</FunctionLevelLinking>
       <IntrinsicFunctions>true</IntrinsicFunctions>
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir)..</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
