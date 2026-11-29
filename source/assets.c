@@ -77,23 +77,23 @@ void set_assets(void) {
 void set_music_assets(void) {
 
 	MM_bg = CP_Sound_LoadMusic("Assets/music/mm_bgmusic.mp3");
-	UI_click = CP_Sound_Load("Assets/music/ui_click.wav");
-	UI_win = CP_Sound_LoadMusic("Assets/music/ui_win.wav");
-	UI_lose = CP_Sound_LoadMusic("Assets/music/ui_lose.wav");
-	UI_youLose = CP_Sound_Load("Assets/music/ui_youLose.wav");
+	UI_click = CP_Sound_Load("Assets/music/ui_click.mp3");
+	UI_win = CP_Sound_LoadMusic("Assets/music/ui_win.mp3");
+	UI_lose = CP_Sound_LoadMusic("Assets/music/ui_lose.mp3");
+	UI_youLose = CP_Sound_Load("Assets/music/ui_youLose.mp3");
 
-	horse_1 = CP_Sound_Load("Assets/music/ui_horse1.wav");
-	horse_2 = CP_Sound_Load("Assets/music/ui_horse2.wav");
-	horse_3 = CP_Sound_Load("Assets/music/ui_horse3.wav");
-	horse_4 = CP_Sound_Load("Assets/music/ui_horse4.wav");
-	horse_5 = CP_Sound_Load("Assets/music/ui_horse5.wav");
+	horse_1 = CP_Sound_Load("Assets/music/ui_horse1.mp3");
+	horse_2 = CP_Sound_Load("Assets/music/ui_horse2.mp3");
+	horse_3 = CP_Sound_Load("Assets/music/ui_horse3.mp3");
+	horse_4 = CP_Sound_Load("Assets/music/ui_horse4.mp3");
+	horse_5 = CP_Sound_Load("Assets/music/ui_horse5.mp3");
 
-	GP_release = CP_Sound_Load("Assets/music/gp_release.wav");
-	GP_slime = CP_Sound_Load("Assets/music/gp_slime.flac");
-	GP_wall = CP_Sound_Load("Assets/music/gp_wall.wav");
-	GP_sand = CP_Sound_Load("Assets/music/gp_sand.wav");
-	GP_bounce = CP_Sound_Load("Assets/music/gp_bounce.wav");
-	GP_ready = CP_Sound_Load("Assets/music/gp_ready.wav");
+	GP_release = CP_Sound_Load("Assets/music/gp_release.mp3");
+	GP_slime = CP_Sound_Load("Assets/music/gp_slime.mp3");
+	GP_wall = CP_Sound_Load("Assets/music/gp_wall.mp3");
+	GP_sand = CP_Sound_Load("Assets/music/gp_sand.mp3");
+	GP_bounce = CP_Sound_Load("Assets/music/gp_bounce.mp3");
+	GP_ready = CP_Sound_Load("Assets/music/gp_ready.mp3");
 }
 
 void set_splash_assets(void) {
