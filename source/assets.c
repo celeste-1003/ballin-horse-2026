@@ -55,7 +55,7 @@ void set_assets(void) {
 	body_font = CP_Font_Load("Assets/fonts/ComicSans.ttf");
 	title_font = CP_Font_Load("Assets/fonts/Kbpaythelady-WAyV.ttf");
 
-	horse_mc = CP_Image_Load("Assets/sprites/horse_golf_ball.png");
+	horse_mc = CP_Image_Load("Assets/sprites/gp_player.png");
 	horse_enemy = CP_Image_Load("Assets/sprites/gp_enemy.png");
 
 	MM_grass = CP_Image_Load("./Assets/sprites/homepage_bg.png");
